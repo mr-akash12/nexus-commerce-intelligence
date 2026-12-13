@@ -1,0 +1,19 @@
+{
+    "total_records": 96456,
+    "train_records": 67519,
+    "validation_records": 14468,
+    "test_records": 14469,
+    "train_late_orders": 6096,
+    "validation_late_orders": 773,
+    "test_late_orders": 957,
+    "train_start": "2016-09-15 12:16:38",
+    "train_end": "2018-04-15 20:23:05",
+    "validation_start": "2018-04-15 20:24:52",
+    "validation_end": "2018-06-21 08:45:30",
+    "test_start": "2018-06-21 08:46:52",
+    "test_end": "2018-08-29 15:00:37",
+    "numerical_features": 20,
+    "categorical_features": 4,
+    "encoded_features": 735,
+    "preprocessing_fit": "training_only"
+}

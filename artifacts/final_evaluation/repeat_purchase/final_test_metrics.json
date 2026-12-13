@@ -1,0 +1,19 @@
+{
+    "test_records": 40143,
+    "actual_positive": 177,
+    "predicted_positive": 98,
+    "threshold": 0.031098360260457213,
+    "precision": 0.030612244897959183,
+    "recall": 0.01694915254237288,
+    "f1_score": 0.02181818181818182,
+    "accuracy": 0.9932989562314725,
+    "roc_auc_original": 0.5665905002302805,
+    "roc_auc_calibrated": 0.5665905002302805,
+    "pr_auc_original": 0.008095894975962314,
+    "pr_auc_calibrated": 0.008095894975962314,
+    "true_positives": 3,
+    "false_positives": 95,
+    "true_negatives": 39871,
+    "false_negatives": 174,
+    "test_data_used_for_tuning": false
+}

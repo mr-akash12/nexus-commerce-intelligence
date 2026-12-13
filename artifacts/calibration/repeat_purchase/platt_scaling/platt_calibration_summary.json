@@ -1,0 +1,30 @@
+{
+    "original_model": "Original Logistic Regression",
+    "calibration_method": "Platt Scaling",
+    "calibration_training_data": "Validation only",
+    "test_data_used_for_fitting": false,
+    "validation": {
+        "original": {
+            "brier_score": 0.2359671555309983,
+            "roc_auc": 0.593779435002492,
+            "pr_auc": 0.022948995004509982
+        },
+        "calibrated": {
+            "brier_score": 0.008276595813385202,
+            "roc_auc": 0.593779435002492,
+            "pr_auc": 0.022948995004509982
+        }
+    },
+    "test": {
+        "original": {
+            "brier_score": 0.22842130274472203,
+            "roc_auc": 0.5665905002302805,
+            "pr_auc": 0.008095894975962314
+        },
+        "calibrated": {
+            "brier_score": 0.004417101720114701,
+            "roc_auc": 0.5665905002302805,
+            "pr_auc": 0.008095894975962314
+        }
+    }
+}

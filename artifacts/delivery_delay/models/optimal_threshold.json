@@ -1,0 +1,15 @@
+{
+    "selected_model": "Logistic Regression",
+    "selection_metric": "Validation F1",
+    "optimal_threshold": 0.57,
+    "validation_pr_auc": 0.15226931332563898,
+    "validation_roc_auc": 0.7549382759781923,
+    "precision": 0.16818425281199786,
+    "recall": 0.40620957309184996,
+    "f1": 0.23787878787878788,
+    "TN": 12142,
+    "FP": 1553,
+    "FN": 459,
+    "TP": 314,
+    "test_data_used": false
+}

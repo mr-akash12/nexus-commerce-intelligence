@@ -1,0 +1,30 @@
+{
+    "selected_model": "Logistic Regression",
+    "feature_count": 14,
+    "features": [
+        "orders_30d",
+        "orders_90d",
+        "orders_180d",
+        "days_since_last_order",
+        "historical_revenue_180d",
+        "average_order_value_180d",
+        "purchase_frequency_ratio",
+        "recent_purchase_intensity",
+        "purchase_recency_score",
+        "recent_activity_flag",
+        "repeat_history_flag",
+        "customer_activity_score",
+        "revenue_per_order",
+        "revenue_activity_ratio"
+    ],
+    "decision_threshold": 0.78,
+    "validation_f1": 0.07003891050583658,
+    "test_metrics": {
+        "PR_AUC": 0.008317734202274055,
+        "ROC_AUC": 0.5516716044796269,
+        "Precision": 0.034482758620689655,
+        "Recall": 0.03389830508474576,
+        "F1": 0.03418803418803419,
+        "Accuracy": 0.9915551901950527
+    }
+}

@@ -1,0 +1,48 @@
+{
+    "project": "NEXUS 2.0",
+    "step": "27 - Calibration Diagnostics",
+    "calibration_method": "Platt Scaling",
+    "binning_strategy": "Quantile",
+    "number_of_bins_requested": 10,
+    "test_baseline_reference": "Validation positive rate; test labels not used to set baseline probability",
+    "validation": {
+        "records": 35391,
+        "positive_count": 295,
+        "actual_positive_rate": 0.00833545251617643,
+        "baseline_probability": 0.00833545251617643,
+        "original": {
+            "ece": 0.47472041267512455,
+            "mce": 0.5742893569244806,
+            "model_brier": 0.2359671555309983,
+            "baseline_brier": 0.008265972747526999,
+            "brier_skill_score": -27.546810247057085
+        },
+        "calibrated": {
+            "ece": 0.0015249119345447013,
+            "mce": 0.002984854520739393,
+            "model_brier": 0.008276595813385202,
+            "baseline_brier": 0.008265972747526999,
+            "brier_skill_score": -0.0012851561676612278
+        }
+    },
+    "test": {
+        "records": 40143,
+        "positive_count": 177,
+        "actual_positive_rate": 0.004409236977804349,
+        "baseline_probability": 0.00833545251617643,
+        "original": {
+            "ece": 0.470827792668928,
+            "mce": 0.5738518122301728,
+            "model_brier": 0.22842130274472203,
+            "baseline_brier": 0.004405210775531667,
+            "brier_skill_score": -50.8525251989001
+        },
+        "calibrated": {
+            "ece": 0.0035596202877396957,
+            "mce": 0.0052066229454664735,
+            "model_brier": 0.004417101720114701,
+            "baseline_brier": 0.004405210775531667,
+            "brier_skill_score": -0.0026992907238583275
+        }
+    }
+}

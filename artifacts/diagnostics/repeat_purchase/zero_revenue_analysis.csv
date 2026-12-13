@@ -1,0 +1,5 @@
+Feature,Target,Total_Records,Zero_Records,Zero_Percentage
+historical_revenue_180d,0,184450,2065,1.1195445920303606
+historical_revenue_180d,1,1676,11,0.6563245823389021
+average_order_value_180d,0,184450,2065,1.1195445920303606
+average_order_value_180d,1,1676,11,0.6563245823389021

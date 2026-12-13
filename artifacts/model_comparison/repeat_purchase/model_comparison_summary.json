@@ -1,0 +1,24 @@
+{
+    "original_model": "Logistic Regression",
+    "engineered_model": "Logistic Regression",
+    "original_feature_count": 6,
+    "engineered_feature_count": 14,
+    "original_threshold": 0.78,
+    "engineered_threshold": 0.78,
+    "original_test_metrics": {
+        "PR_AUC": 0.008095894975962314,
+        "ROC_AUC": 0.5665905002302805,
+        "Precision": 0.0380952380952381,
+        "Recall": 0.022598870056497175,
+        "F1": 0.028368794326241134,
+        "Accuracy": 0.9931744015145854
+    },
+    "engineered_test_metrics": {
+        "PR_AUC": 0.008317734202274055,
+        "ROC_AUC": 0.5516716044796269,
+        "Precision": 0.034482758620689655,
+        "Recall": 0.03389830508474576,
+        "F1": 0.03418803418803419,
+        "Accuracy": 0.9915551901950527
+    }
+}

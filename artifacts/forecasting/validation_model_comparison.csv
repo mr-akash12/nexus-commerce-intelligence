@@ -1,0 +1,5 @@
+model,MAE,RMSE,WAPE_percent
+Naive_Lag_1,6.1495,12.4233,23.79
+Moving_Average_4_Weeks,6.4169,13.6642,24.83
+Random_Forest,6.81,13.4405,26.35
+XGBoost,7.3736,15.3865,28.53

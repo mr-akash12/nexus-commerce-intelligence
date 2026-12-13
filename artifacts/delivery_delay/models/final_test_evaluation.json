@@ -1,0 +1,18 @@
+{
+    "model": "Logistic Regression",
+    "threshold": 0.57,
+    "evaluation_dataset": "test",
+    "test_records": 14469,
+    "test_late_rate": 0.06614140576404727,
+    "pr_auc": 0.10698172638936751,
+    "roc_auc": 0.6392027087807084,
+    "precision": 0.12534435261707988,
+    "recall": 0.19017763845350052,
+    "f1": 0.15110004151100043,
+    "accuracy": 0.8586633492293869,
+    "TN": 12242,
+    "FP": 1270,
+    "FN": 775,
+    "TP": 182,
+    "production_approved": false
+}

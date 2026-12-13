@@ -1,0 +1,27 @@
+{
+    "project": "NEXUS 2.0",
+    "task": "90-day repeat purchase prediction",
+    "model_name": "Original Logistic Regression",
+    "selection_metric": "Validation PR-AUC",
+    "validation_pr_auc": 0.022948995004509982,
+    "feature_count": 6,
+    "feature_set": "Original six historical features",
+    "decision_threshold": 0.78,
+    "validation_f1": 0.07010309278350516,
+    "test_metrics": {
+        "PR_AUC": 0.008095894975962314,
+        "ROC_AUC": 0.5665905002302805,
+        "Precision": 0.0380952380952381,
+        "Recall": 0.022598870056497175,
+        "F1": 0.028368794326241134,
+        "Accuracy": 0.9931744015145854
+    },
+    "model_status": "Research candidate - not production approved",
+    "limitations": [
+        "Severe class imbalance",
+        "Low repeat-purchase recall",
+        "Limited historical observation period",
+        "Single validation and test snapshot dates",
+        "Model requires further validation before deployment"
+    ]
+}

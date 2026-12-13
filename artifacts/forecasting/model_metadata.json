@@ -1,0 +1,13 @@
+{
+    "selected_model": "Naive_Lag_1",
+    "selection_metric": "Validation MAE",
+    "target": "units_sold",
+    "forecast_granularity": "Weekly product category demand",
+    "test_metrics": {
+        "model": "Naive_Lag_1",
+        "MAE": 7.4993,
+        "RMSE": 16.0736,
+        "WAPE_percent": 34.78
+    },
+    "model_type": "baseline"
+}

@@ -1,0 +1,12 @@
+{
+    "model": "Original Logistic Regression",
+    "validation_brier_score": 0.2359671555309983,
+    "test_brier_score": 0.22842130274472203,
+    "validation_baseline_brier_score": 0.008265972747526999,
+    "test_baseline_brier_score": 0.004389795607077911,
+    "validation_positive_rate": 0.00833545251617643,
+    "test_positive_rate": 0.004409236977804349,
+    "validation_records": 35391,
+    "test_records": 40143,
+    "calibration_method": "Diagnostic only; no recalibration fitted"
+}

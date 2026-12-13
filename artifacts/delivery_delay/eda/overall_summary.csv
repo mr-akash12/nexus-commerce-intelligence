@@ -1,0 +1,6 @@
+metric,value
+total_orders,96456.0
+on_time_orders,88630.0
+late_orders,7826.0
+on_time_rate_percentage,91.89
+late_delivery_rate_percentage,8.11

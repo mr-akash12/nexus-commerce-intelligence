@@ -1,0 +1,18 @@
+{
+    "project": "NEXUS 2.0",
+    "task": "Delivery Delay Prediction",
+    "selected_model": "Logistic_Regression",
+    "selection_metric": "Validation PR-AUC",
+    "validation_metrics": {
+        "PR_AUC": 0.15226931332563898,
+        "ROC_AUC": 0.7549382759781923,
+        "precision": 0.14391143911439114,
+        "recall": 0.5045278137128072,
+        "F1": 0.2239448751076658,
+        "accuracy": 0.8131739010229472
+    },
+    "classification_threshold": 0.5,
+    "random_state": 42,
+    "status": "Research candidate - not production approved",
+    "test_data_used_for_selection": false
+}

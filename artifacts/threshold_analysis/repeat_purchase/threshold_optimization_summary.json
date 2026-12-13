@@ -1,0 +1,32 @@
+{
+    "project": "NEXUS 2.0",
+    "step": "28 - Decision Threshold Optimization",
+    "optimization_metric": "Validation F1 Score",
+    "selected_threshold": 0.031098360260457213,
+    "validation_records": 35391,
+    "validation_positive_rate": 0.00833545251617643,
+    "selected_threshold_metrics": {
+        "threshold": 0.031098360260457213,
+        "precision": 0.10179640718562874,
+        "recall": 0.0576271186440678,
+        "f1_score": 0.0735930735930736,
+        "true_positives": 17,
+        "false_positives": 150,
+        "true_negatives": 34946,
+        "false_negatives": 278,
+        "customers_selected": 167
+    },
+    "default_threshold_metrics": {
+        "threshold": 0.5,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1_score": 0.0,
+        "true_positives": 0,
+        "false_positives": 3,
+        "true_negatives": 35093,
+        "false_negatives": 295,
+        "customers_selected": 3
+    },
+    "test_data_used_for_threshold_selection": false,
+    "note": "Exploratory threshold. Calibrator and threshold were both fitted/selected using validation labels. Independent final evaluation is still required."
+}

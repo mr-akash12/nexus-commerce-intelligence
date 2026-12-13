@@ -1,0 +1,2 @@
+model,MAE,RMSE,WAPE_percent
+Naive_Lag_1,7.4993,16.0736,34.78
