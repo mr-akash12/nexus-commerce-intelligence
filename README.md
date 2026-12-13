@@ -4,7 +4,6 @@
 
 NEXUS Commerce Intelligence is an end-to-end portfolio project built around the Brazilian Olist e-commerce dataset. It brings together commerce analytics, a PostgreSQL data warehouse, a Python/FastAPI backend, a Next.js dashboard, SQL analytics and machine-learning workflows in one project.
 
-> **Project status:** Active development. This README records the implementation and repository contents available as of **14 December 2026**. Features described as planned or in progress should not be interpreted as completed or production-deployed.
 
 ---
 
@@ -169,21 +168,7 @@ Backend and frontend startup commands should be followed from their respective p
 - Treat model metrics as experiment-specific results and consult the corresponding evaluation files for their validation context.
 - Do not expose database credentials or unrestricted database access through the API or dashboard.
 
-## Current development status — 14 December 2026
 
-- [x] Git repository initialised locally.
-- [x] Initial project commit created locally (`b9c15d5`).
-- [x] Backend, SQL, documentation, application and analytics/ML artifacts included in the initial commit.
-- [x] `.gitignore` includes rules for environment files, Python environments, Node/Next.js build output and raw data folders.
-- [ ] Confirm successful push of the complete repository to GitHub.
-- [ ] Verify that the `frontend/` source is tracked as ordinary files in the main repository, not as an embedded Git repository.
-- [ ] Complete and verify the Sales Analytics dashboard UI.
-- [ ] Verify clean-clone setup, database initialisation and Docker Compose startup.
-- [ ] Add verified screenshots, API documentation, tests and demo instructions as those items are completed.
-
-## Next development session
-
-The next session should begin by confirming the GitHub push and checking the repository contents, especially the frontend directory. After that, continue the Sales Analytics dashboard implementation, validate it against the existing API data, and update this README only with work that has actually been completed and checked.
 
 ## Author
 
